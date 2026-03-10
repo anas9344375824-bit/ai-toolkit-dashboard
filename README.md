@@ -25,7 +25,7 @@ A simple platform that combines multiple AI tools in one place.
 
 ## Live Demo
 
-file:///D:/ai-toolkit-dashboard/index.html
+file:///D:/ai-toolkit-dashboard/index.html screenshots/dashboard.png
 
 ## Author
 
