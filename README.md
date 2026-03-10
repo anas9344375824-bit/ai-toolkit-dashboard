@@ -25,7 +25,7 @@ A simple platform that combines multiple AI tools in one place.
 
 ## Live Demo
 
-file:///D:/ai-toolkit-dashboard/index.html screenshots/dashboard.png
+{https://ai-toolkit-dashboard.vercel.app/} screenshots/dashboard.png
 
 ## Author
 
